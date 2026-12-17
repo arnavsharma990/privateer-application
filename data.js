@@ -237,7 +237,7 @@ export const steps = [
 ];
 
 export const links = {
-  portfolio: "https://arnavsharma4work.netlify.app",
+  portfolio: "https://arnavsharmawork.netlify.app/",
   github: "https://github.com/arnavsharma990",
   email: "mailto:2006arnavsharma@gmail.com",
   live: "https://tour-of-privateer.vercel.app/",
