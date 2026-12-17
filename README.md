@@ -4,7 +4,7 @@ A web version of my LFX Mentorship application for **Tour of Privateer**
 (Privateer, Winter 2027). The letter is the same; the difference is that every
 claim is a link, and every stop explains itself.
 
-Live: **https://privateer-application.vercel.app** (after the first deploy)
+Live: **https://arnavsharma990.github.io/privateer-application/**
 
 ## What is here
 
@@ -25,13 +25,12 @@ python3 -m http.server 8000
 # then open http://localhost:8000
 ```
 
-Any static host works. For Vercel:
+Any static host works. It is already published with GitHub Pages from the
+`master` branch root, so a push to `master` redeploys it. For Vercel instead:
 
 ```bash
 npx vercel --prod
 ```
-
-For GitHub Pages, serve the repository root from the default branch.
 
 ## Structure
 
